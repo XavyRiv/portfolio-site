@@ -1,0 +1,49 @@
+/* My passion is graphic design */
+body {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    text-align: center;
+    background-color: #f0f8ff; /* AliceBlue */
+    color: #3d3d3d;
+}
+
+header {
+    background-color: #ffb6c1; /* LightPink */
+    padding: 20px;
+    border: 5px dotted rebeccapurple;
+    animation: wobble 2.5s infinite;
+}
+
+h1 {
+    color: #ff4500; /* OrangeRed */
+}
+
+.project {
+    background-color: #fffacd; /* LemonChiffon */
+    border: 2px solid #00ced1; /* DarkTurquoise */
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+}
+
+.skills ul {
+    list-style-type: '✅ '; /* A little emoji flair */
+    display: inline-block;
+    text-align: left;
+}
+
+footer {
+    margin-top: 50px;
+    font-size: 0.8em;
+}
+
+/* A little animation for extra flair */
+@keyframes wobble {
+    0% { transform: rotate(0deg); }
+    15% { transform: rotate(-3deg); }
+    30% { transform: rotate(2deg); }
+    45% { transform: rotate(-1deg); }
+    60% { transform: rotate(0.5deg); }
+    75% { transform: rotate(0deg); }
+    100% { transform: rotate(0deg); }
+}
